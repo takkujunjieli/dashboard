@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-11-21T02:25:35+00:00",
+ "updated_at": "2026-11-22T01:26:29+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Tech outages are fueling a new doomsday economy",
+   "link": "https://www.cnbc.com/2026/11/21/emergency-prep-spending-tech-outages.html",
+   "published": "2026-11-21T15:04:56+00:00",
+   "summary": "Recent technology outages have left some worried about AI cyberattacks and the U.S. electricity grid. The doomsday economy is heating up as a result."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -96,14 +104,6 @@
    "link": "https://www.cnbc.com/2026/11/12/uk-gdp-third-quarter-2026.html",
    "published": "2026-11-12T08:02:15+00:00",
    "summary": "The U.K. economy grew 0.7% in the third quarter of the year, in line with estimates."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Consumers are showing signs of strain even as they keep spending, CNBC/NRF Retail Monitor shows",
-   "link": "https://www.cnbc.com/2026/11/11/october-retail-sales-cnbc-nrf-2026.html",
-   "published": "2026-11-11T12:27:47+00:00",
-   "summary": "Retail sales rose at their slowest pace in nearly a year in October as American consumers showed signs of strain from high prices."
   }
  ],
  "errors": [
@@ -121,7 +121,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-11T02%3A24%3A58Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-12T01%3A25%3A53Z"
   }
  ]
 }
