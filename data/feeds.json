@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-22T01:26:29+00:00",
+ "updated_at": "2026-11-23T01:50:33+00:00",
  "items": [
   {
    "source": "CNBC Markets",
@@ -96,14 +96,6 @@
    "link": "https://www.cnbc.com/2026/11/13/ppi-inflation-report-october-2026.html",
    "published": "2026-11-13T15:44:16+00:00",
    "summary": "The producer price index was expected to increase 0.4% in October, according to the Dow Jones consensus."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "UK economy expands 0.7% in third quarter as AI provides 'extra engine of growth'",
-   "link": "https://www.cnbc.com/2026/11/12/uk-gdp-third-quarter-2026.html",
-   "published": "2026-11-12T08:02:15+00:00",
-   "summary": "The U.K. economy grew 0.7% in the third quarter of the year, in line with estimates."
   }
  ],
  "errors": [
@@ -121,7 +113,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-12T01%3A25%3A53Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-13T01%3A49%3A56Z"
   }
  ]
 }
