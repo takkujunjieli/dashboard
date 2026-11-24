@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-11-23T01:50:33+00:00",
+ "updated_at": "2026-11-24T05:24:48+00:00",
  "items": [
+  {
+   "source": "Seeking Alpha Transcripts",
+   "category": "news",
+   "title": "CrowdStrike Holdings, Inc. (CRWD) Q3 2027 Earnings Call Transcript",
+   "link": "https://seekingalpha.com/article/4971240-crowdstrike-holdings-inc-crwd-q3-2027-earnings-call-transcript?source=feed_sector_transcripts",
+   "published": "2026-11-24T00:01:32+00:00",
+   "summary": ""
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Peterson: Here’s what Bessent’s about-face on Jensen Huang reveals about Trump and China",
+   "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
+   "published": "2026-11-23T21:00:59+00:00",
+   "summary": "Treasury Secretary Scott Bessent was becoming the face of an emerging harder line on Nvidia— until he reversed course"
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -72,30 +88,6 @@
    "link": "https://www.cnbc.com/2026/11/16/japan-q3-gdp-energy-oil-prices.html",
    "published": "2026-11-16T02:56:24+00:00",
    "summary": "Energy subsidies for households had reportedly expired in September, exposing the economy to the higher energy prices brought about by the Iran war."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "AI risks are the biggest threat to the financial system, Fed survey finds",
-   "link": "https://www.cnbc.com/2026/11/13/ai-risks-financial-system-federal-reserve.html",
-   "published": "2026-11-13T21:18:30+00:00",
-   "summary": "The report comes with Wall Street on edge over high-flying AI hyperscalers, while communities are on alert for the rapid spread of data centers."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Bessent blames Lutnick’s Commerce as he slams Nvidia chip ‘leakage’ to China",
-   "link": "https://www.cnbc.com/2026/11/13/us-inflation-outlook-federal-reserve-rate-hike.html",
-   "published": "2026-11-13T17:06:57+00:00",
-   "summary": "Jensen Huang resigned as Nvidia CEO days after admitting to an affair following scrutiny of his relationship with a woman reportedly deemed a Chinese spy."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Wholesale prices rose 0.3% in October, putting annual rate at 6.5%, the highest in nearly four years",
-   "link": "https://www.cnbc.com/2026/11/13/ppi-inflation-report-october-2026.html",
-   "published": "2026-11-13T15:44:16+00:00",
-   "summary": "The producer price index was expected to increase 0.4% in October, according to the Dow Jones consensus."
   }
  ],
  "errors": [
@@ -113,7 +105,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-13T01%3A49%3A56Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-14T05%3A24%3A11Z"
   }
  ]
 }
