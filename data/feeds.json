@@ -1,13 +1,37 @@
 {
- "updated_at": "2026-11-24T05:24:48+00:00",
+ "updated_at": "2026-11-25T04:19:02+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
+   "link": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
+   "published": "2026-11-25T04:06:01+00:00",
+   "summary": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model."
+  },
   {
    "source": "Seeking Alpha Transcripts",
    "category": "news",
-   "title": "CrowdStrike Holdings, Inc. (CRWD) Q3 2027 Earnings Call Transcript",
-   "link": "https://seekingalpha.com/article/4971240-crowdstrike-holdings-inc-crwd-q3-2027-earnings-call-transcript?source=feed_sector_transcripts",
-   "published": "2026-11-24T00:01:32+00:00",
+   "title": "Dell Technologies Inc. (DELL) Q3 2027 Earnings Call Transcript",
+   "link": "https://seekingalpha.com/article/4971636-dell-technologies-inc-dell-q3-2027-earnings-call-transcript?source=feed_sector_transcripts",
+   "published": "2026-11-25T01:11:22+00:00",
    "summary": ""
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
+   "link": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
+   "published": "2026-11-24T18:34:43+00:00",
+   "summary": "The Conference Board survey released Tuesday showed improvement across the board, with the headline confidence index jumping to 103.3."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Why France is at risk of recession — and what could keep it out of one",
+   "link": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
+   "published": "2026-11-24T11:15:30+00:00",
+   "summary": "Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity."
   },
   {
    "source": "CNBC Markets",
@@ -97,7 +121,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -105,7 +129,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-14T05%3A24%3A11Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-15T04%3A18%3A26Z"
   }
  ]
 }
