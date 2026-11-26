@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-11-25T04:19:02+00:00",
+ "updated_at": "2026-11-26T03:40:30+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
+   "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
+   "published": "2026-11-25T21:56:43+00:00",
+   "summary": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?"
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
+   "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+   "published": "2026-11-25T16:17:13+00:00",
+   "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
+   "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+   "published": "2026-11-25T14:18:45+00:00",
+   "summary": "The personal consumption expenditures price index was expected to show an annual inflation rate of 3.8% in October, according to the Dow Jones consensus."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -8,14 +32,6 @@
    "link": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
    "published": "2026-11-25T04:06:01+00:00",
    "summary": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model."
-  },
-  {
-   "source": "Seeking Alpha Transcripts",
-   "category": "news",
-   "title": "Dell Technologies Inc. (DELL) Q3 2027 Earnings Call Transcript",
-   "link": "https://seekingalpha.com/article/4971636-dell-technologies-inc-dell-q3-2027-earnings-call-transcript?source=feed_sector_transcripts",
-   "published": "2026-11-25T01:11:22+00:00",
-   "summary": ""
   },
   {
    "source": "CNBC Markets",
@@ -104,14 +120,6 @@
    "link": "https://www.cnbc.com/2026/11/17/alberto-musalem-fed-interest-rates.html",
    "published": "2026-11-17T13:40:54+00:00",
    "summary": "The forecast represents one of the most hawkish views among policymakers."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Japan's economy unexpectedly contracts in third-quarter as elevated energy costs bite",
-   "link": "https://www.cnbc.com/2026/11/16/japan-q3-gdp-energy-oil-prices.html",
-   "published": "2026-11-16T02:56:24+00:00",
-   "summary": "Energy subsidies for households had reportedly expired in September, exposing the economy to the higher energy prices brought about by the Iran war."
   }
  ],
  "errors": [
@@ -121,7 +129,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -129,7 +137,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-15T04%3A18%3A26Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-16T03%3A39%3A53Z"
   }
  ]
 }
