@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-11-26T03:40:30+00:00",
+ "updated_at": "2026-11-27T03:43:58+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "China industrial profits growth surges to a 5-month high of 20.1% in October",
+   "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
+   "published": "2026-11-27T02:04:09+00:00",
+   "summary": "China's economy has been running at two speeds, with AI-related manufacturing and exports powering growth while household consumption has been lagging."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
+   "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
+   "published": "2026-11-26T15:28:26+00:00",
+   "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
+   "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
+   "published": "2026-11-26T12:46:55+00:00",
+   "summary": "The U.S. planned a fresh tariff salvo on 14 trading partners, while offering some countries lower rates if they secure trade deals with Washington."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -137,7 +161,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-16T03%3A39%3A53Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-17T03%3A43%3A21Z"
   }
  ]
 }
