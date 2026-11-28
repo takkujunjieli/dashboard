@@ -1,21 +1,37 @@
 {
- "updated_at": "2026-11-27T03:43:58+00:00",
+ "updated_at": "2026-11-28T03:24:44+00:00",
  "items": [
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "China industrial profits growth surges to a 5-month high of 20.1% in October",
-   "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
-   "published": "2026-11-27T02:04:09+00:00",
-   "summary": "China's economy has been running at two speeds, with AI-related manufacturing and exports powering growth while household consumption has been lagging."
+   "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
+   "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+   "published": "2026-11-27T21:45:41+00:00",
+   "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
+   "link": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
+   "published": "2026-11-27T08:47:36+00:00",
+   "summary": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model."
   },
   {
    "source": "CNBC Markets",
    "category": "news",
    "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
    "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-   "published": "2026-11-26T15:28:26+00:00",
+   "published": "2026-11-27T06:50:38+00:00",
    "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
+   "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
+   "published": "2026-11-27T06:09:51+00:00",
+   "summary": "China's economy has been running at two speeds, with AI-related manufacturing and exports powering growth while consumption, real estate investment lag."
   },
   {
    "source": "CNBC Markets",
@@ -36,26 +52,10 @@
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-   "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-   "published": "2026-11-25T16:17:13+00:00",
-   "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
    "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
    "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
    "published": "2026-11-25T14:18:45+00:00",
    "summary": "The personal consumption expenditures price index was expected to show an annual inflation rate of 3.8% in October, according to the Dow Jones consensus."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
-   "link": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
-   "published": "2026-11-25T04:06:01+00:00",
-   "summary": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model."
   },
   {
    "source": "CNBC Markets",
@@ -128,22 +128,6 @@
    "link": "https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html",
    "published": "2026-11-18T07:57:37+00:00",
    "summary": "It put the U.K.'s annual inflation rate at a 1-year high."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Japan exports in October surge 20.5%, beating estimates on robust chip shipments",
-   "link": "https://www.cnbc.com/2026/11/18/japan-exports-october-imports-chips.html",
-   "published": "2026-11-18T00:35:31+00:00",
-   "summary": "Semiconductor shipments spiked almost 50% year on year."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "St. Louis Fed's Musalem says four more rate hikes may be needed in coming months",
-   "link": "https://www.cnbc.com/2026/11/17/alberto-musalem-fed-interest-rates.html",
-   "published": "2026-11-17T13:40:54+00:00",
-   "summary": "The forecast represents one of the most hawkish views among policymakers."
   }
  ],
  "errors": [
@@ -161,7 +145,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-17T03%3A43%3A21Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-18T03%3A24%3A07Z"
   }
  ]
 }
