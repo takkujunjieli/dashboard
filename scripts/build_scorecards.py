@@ -485,6 +485,9 @@ STOCKS = {
     "RCL": ("W", [(None, ""), (None, ""), (None, "")]),
     "U": ("W", [(None, ""), (None, ""), (None, "")]),
     "CBRS": ("W", [(None, ""), (None, ""), (None, "")]),
+    "ARM": ("W", [(None, ""), (None, ""), (None, "")]),
+    "ANF": ("W", [(None, ""), (None, ""), (None, "")]),
+    "DKS": ("W", [(None, ""), (None, ""), (None, "")]),
     "GEV": (
         "L",
         [
@@ -505,16 +508,18 @@ STOCKS = {
 }
 
 DIR_FULL = {"L": "Long", "S": "Short", "W": "Watch"}
+SCORECARD_ONLY_TICKERS = {"ARM", "ANF", "DKS"}
 CONFIG = OUT.parent.parent / "config" / "tickers.json"
 trading_tickers = json.loads(CONFIG.read_text(encoding="utf-8"))["watchlist"]
 for ticker in trading_tickers:
     STOCKS.setdefault(ticker, ("W", [(None, ""), (None, ""), (None, "")]))
 
-# 当前 Trading Desk 全量纳入；已从 Desk 删除但已有明确 Long/Short 观点的历史标的继续保留。
+# 纳入 Trading Desk、单独加入 Scorecards 的标的，以及已有明确 Long/Short 的历史标的。
 retained_view_tickers = [
     ticker
     for ticker, (direction, _) in STOCKS.items()
-    if ticker not in trading_tickers and direction in {"L", "S"}
+    if ticker not in trading_tickers
+    and (ticker in SCORECARD_ONLY_TICKERS or direction in {"L", "S"})
 ]
 ORDER = [*trading_tickers, *retained_view_tickers]
 
