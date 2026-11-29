@@ -51,7 +51,6 @@
   "deep": [],
   "uncertain": [
     "GEV",
-    "NBIS",
     "SNDK",
     "TER",
     "NVDA",
@@ -97,6 +96,7 @@
     "NCLH",
     "CCL",
     "RCL",
-    "CHTR"
+    "CHTR",
+    "NBIS"
   ]
 }
