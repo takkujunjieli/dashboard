@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-11-28T03:24:44+00:00",
+ "updated_at": "2026-11-29T02:12:47+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+   "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+   "published": "2026-11-28T06:00:01+00:00",
+   "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -112,22 +120,6 @@
    "link": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html",
    "published": "2026-11-19T20:21:10+00:00",
    "summary": "The tech giant's web of ties to other companies is raising the possibility that it could do far-reaching economic and financial damage."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk",
-   "link": "https://www.cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html",
-   "published": "2026-11-18T14:09:26+00:00",
-   "summary": "The rules require data centers in Southeast Asia to seek U.S. approval to buy advanced AI chips, threatening to slow a build-out fueled heavily on Chinese demand."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Record diesel prices drive UK inflation to 1-year high of 3.6%",
-   "link": "https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html",
-   "published": "2026-11-18T07:57:37+00:00",
-   "summary": "It put the U.K.'s annual inflation rate at a 1-year high."
   }
  ],
  "errors": [
@@ -145,7 +137,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-18T03%3A24%3A07Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-19T02%3A12%3A09Z"
   }
  ]
 }
