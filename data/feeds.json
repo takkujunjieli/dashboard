@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-11-29T02:12:47+00:00",
+ "updated_at": "2026-11-30T02:48:48+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "published": "2026-11-30T01:56:07+00:00",
+   "summary": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -104,22 +112,6 @@
    "link": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
    "published": "2026-11-20T21:07:08+00:00",
    "summary": "Kevin Warsh sees AI at a turning point. He faces tough questions on jobs and interest rates."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Japan core inflation soars to highest this year as energy subsidy expiry pushes up consumer prices",
-   "link": "https://www.cnbc.com/2026/11/20/japan-inflation-cpi-october.html",
-   "published": "2026-11-20T01:49:03+00:00",
-   "summary": "The core inflation figure — which strips out prices of food — was lower than the 2.3% expected by Reuters-polled economists."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Peterson: Nvidia’s leadership crisis tests the chipmaker’s role as the ‘central bank of AI’",
-   "link": "https://www.cnbc.com/2026/11/11/nvidia-jensen-huang-ai-financial-system-risk.html",
-   "published": "2026-11-19T20:21:10+00:00",
-   "summary": "The tech giant's web of ties to other companies is raising the possibility that it could do far-reaching economic and financial damage."
   }
  ],
  "errors": [
@@ -137,7 +129,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-19T02%3A12%3A09Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-20T02%3A48%3A11Z"
   }
  ]
 }
