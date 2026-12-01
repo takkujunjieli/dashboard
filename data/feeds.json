@@ -1,13 +1,45 @@
 {
- "updated_at": "2026-11-30T02:48:48+00:00",
+ "updated_at": "2026-12-01T10:01:41+00:00",
  "items": [
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+   "title": "South Korea exports more than double in November as chip shipments surge 265%",
+   "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+   "published": "2026-12-01T08:27:32+00:00",
+   "summary": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "published": "2026-12-01T05:07:54+00:00",
+   "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country."
+  },
+  {
+   "source": "Seeking Alpha Transcripts",
+   "category": "news",
+   "title": "Teradyne, Inc. (TER) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
+   "link": "https://seekingalpha.com/article/4973291-teradyne-inc-ter-presents-at-30th-annual-ubs-global-technology-and-ai-conference-transcript?source=feed_sector_transcripts",
+   "published": "2026-12-01T02:41:27+00:00",
+   "summary": ""
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+   "published": "2026-11-30T11:06:32+00:00",
+   "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "published": "2026-11-30T01:56:07+00:00",
-   "summary": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025."
+   "published": "2026-11-30T06:43:14+00:00",
+   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation."
   },
   {
    "source": "CNBC Markets",
@@ -104,14 +136,6 @@
    "link": "https://www.cnbc.com/2026/11/21/emergency-prep-spending-tech-outages.html",
    "published": "2026-11-21T15:04:56+00:00",
    "summary": "Recent technology outages have left some worried about AI cyberattacks and the U.S. electricity grid. The doomsday economy is heating up as a result."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-   "link": "https://www.cnbc.com/2026/11/16/kevin-warsh-fed-ai-jobs-productivity-interest-rateshtml.html",
-   "published": "2026-11-20T21:07:08+00:00",
-   "summary": "Kevin Warsh sees AI at a turning point. He faces tough questions on jobs and interest rates."
   }
  ],
  "errors": [
@@ -129,7 +153,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-20T02%3A48%3A11Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-21T10%3A01%3A04Z"
   }
  ]
 }
