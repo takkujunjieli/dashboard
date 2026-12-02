@@ -1,6 +1,54 @@
 {
- "updated_at": "2026-12-01T10:01:41+00:00",
+ "updated_at": "2026-12-02T16:54:33+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Private companies added 76,000 jobs in November, close to expectations",
+   "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "published": "2026-12-02T15:25:52+00:00",
+   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+   "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+   "published": "2026-12-02T09:18:21+00:00",
+   "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "published": "2026-12-02T08:28:24+00:00",
+   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "published": "2026-12-01T19:57:38+00:00",
+   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Job openings rose in October to highest level in more than two years",
+   "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "published": "2026-12-01T17:01:17+00:00",
+   "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+   "published": "2026-12-01T11:23:18+00:00",
+   "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -16,14 +64,6 @@
    "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
    "published": "2026-12-01T05:07:54+00:00",
    "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country."
-  },
-  {
-   "source": "Seeking Alpha Transcripts",
-   "category": "news",
-   "title": "Teradyne, Inc. (TER) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
-   "link": "https://seekingalpha.com/article/4973291-teradyne-inc-ter-presents-at-30th-annual-ubs-global-technology-and-ai-conference-transcript?source=feed_sector_transcripts",
-   "published": "2026-12-01T02:41:27+00:00",
-   "summary": ""
   },
   {
    "source": "CNBC Markets",
@@ -120,22 +160,6 @@
    "link": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
    "published": "2026-11-24T11:15:30+00:00",
    "summary": "Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Peterson: Here’s what Bessent’s about-face on Jensen Huang reveals about Trump and China",
-   "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
-   "published": "2026-11-23T21:00:59+00:00",
-   "summary": "Treasury Secretary Scott Bessent was becoming the face of an emerging harder line on Nvidia— until he reversed course"
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Tech outages are fueling a new doomsday economy",
-   "link": "https://www.cnbc.com/2026/11/21/emergency-prep-spending-tech-outages.html",
-   "published": "2026-11-21T15:04:56+00:00",
-   "summary": "Recent technology outages have left some worried about AI cyberattacks and the U.S. electricity grid. The doomsday economy is heating up as a result."
   }
  ],
  "errors": [
@@ -153,7 +177,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-21T10%3A01%3A04Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-22T16%3A53%3A57Z"
   }
  ]
 }
