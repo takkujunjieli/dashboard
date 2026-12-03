@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-02T16:54:33+00:00",
+ "updated_at": "2026-12-03T21:06:07+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "published": "2026-12-03T02:44:30+00:00",
+   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -152,14 +160,6 @@
    "link": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
    "published": "2026-11-24T18:34:43+00:00",
    "summary": "The Conference Board survey released Tuesday showed improvement across the board, with the headline confidence index jumping to 103.3."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Why France is at risk of recession — and what could keep it out of one",
-   "link": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
-   "published": "2026-11-24T11:15:30+00:00",
-   "summary": "Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity."
   }
  ],
  "errors": [
@@ -169,7 +169,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -177,7 +177,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-22T16%3A53%3A57Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-23T21%3A05%3A30Z"
   }
  ]
 }
