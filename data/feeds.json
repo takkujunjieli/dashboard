@@ -1,6 +1,30 @@
 {
- "updated_at": "2026-12-04T10:44:55+00:00",
+ "updated_at": "2026-12-05T02:59:58+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "published": "2026-12-04T15:52:20+00:00",
+   "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "published": "2026-12-04T13:57:27+00:00",
+   "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "published": "2026-12-04T13:25:44+00:00",
+   "summary": "Trump said the pair discussed the economy and the labor market."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -16,14 +40,6 @@
    "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
    "published": "2026-12-04T06:03:37+00:00",
    "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "published": "2026-12-03T22:50:01+00:00",
-   "summary": "Trump said the pair discussed the economy and the labor market."
   },
   {
    "source": "CNBC Markets",
@@ -144,22 +160,6 @@
    "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
    "published": "2026-11-26T12:46:55+00:00",
    "summary": "The U.S. planned a fresh tariff salvo on 14 trading partners, while offering some countries lower rates if they secure trade deals with Washington."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-   "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-   "published": "2026-11-25T21:56:43+00:00",
-   "summary": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?"
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
-   "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-   "published": "2026-11-25T14:18:45+00:00",
-   "summary": "The personal consumption expenditures price index was expected to show an annual inflation rate of 3.8% in October, according to the Dow Jones consensus."
   }
  ],
  "errors": [
@@ -177,7 +177,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-24T10%3A44%3A17Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-25T02%3A59%3A21Z"
   }
  ]
 }
