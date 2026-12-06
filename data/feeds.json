@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-05T02:59:58+00:00",
+ "updated_at": "2026-12-06T02:26:43+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "published": "2026-12-05T13:00:01+00:00",
+   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time."
+  },
+  {
+   "source": "Seeking Alpha Transcripts",
+   "category": "news",
+   "title": "Lumentum Holdings Inc. (LITE) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
+   "link": "https://seekingalpha.com/article/4975076-lumentum-holdings-inc-lite-presents-at-30th-annual-ubs-global-technology-and-ai-conference?source=feed_sector_transcripts",
+   "published": "2026-12-05T07:21:50+00:00",
+   "summary": ""
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -152,14 +168,6 @@
    "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
    "published": "2026-11-27T06:09:51+00:00",
    "summary": "China's economy has been running at two speeds, with AI-related manufacturing and exports powering growth while consumption, real estate investment lag."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-   "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-   "published": "2026-11-26T12:46:55+00:00",
-   "summary": "The U.S. planned a fresh tariff salvo on 14 trading partners, while offering some countries lower rates if they secure trade deals with Washington."
   }
  ],
  "errors": [
@@ -177,7 +185,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-25T02%3A59%3A21Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-26T02%3A26%3A06Z"
   }
  ]
 }
