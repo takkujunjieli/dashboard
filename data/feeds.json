@@ -1,12 +1,20 @@
 {
- "updated_at": "2026-12-06T02:26:43+00:00",
+ "updated_at": "2026-12-07T02:39:59+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "published": "2026-12-07T00:52:54+00:00",
+   "summary": "Modern China's first generation of entrepreneurs face a business transition test."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
    "title": "AI is changing the labor market — even if it’s not killing jobs",
    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "published": "2026-12-05T13:00:01+00:00",
+   "published": "2026-12-06T15:06:45+00:00",
    "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time."
   },
   {
@@ -156,14 +164,6 @@
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-   "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-   "published": "2026-11-27T06:50:38+00:00",
-   "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
    "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
    "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
    "published": "2026-11-27T06:09:51+00:00",
@@ -185,7 +185,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-26T02%3A26%3A06Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-27T02%3A39%3A21Z"
   }
  ]
 }
