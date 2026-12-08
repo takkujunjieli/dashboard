@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T02:39:59+00:00",
+ "updated_at": "2026-12-08T07:12:07+00:00",
  "items": [
   {
    "source": "CNBC Markets",
@@ -16,14 +16,6 @@
    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
    "published": "2026-12-06T15:06:45+00:00",
    "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time."
-  },
-  {
-   "source": "Seeking Alpha Transcripts",
-   "category": "news",
-   "title": "Lumentum Holdings Inc. (LITE) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
-   "link": "https://seekingalpha.com/article/4975076-lumentum-holdings-inc-lite-presents-at-30th-annual-ubs-global-technology-and-ai-conference?source=feed_sector_transcripts",
-   "published": "2026-12-05T07:21:50+00:00",
-   "summary": ""
   },
   {
    "source": "CNBC Markets",
@@ -152,22 +144,6 @@
    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
    "published": "2026-11-30T06:43:14+00:00",
    "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-   "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-   "published": "2026-11-28T06:00:01+00:00",
-   "summary": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
-   "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
-   "published": "2026-11-27T06:09:51+00:00",
-   "summary": "China's economy has been running at two speeds, with AI-related manufacturing and exports powering growth while consumption, real estate investment lag."
   }
  ],
  "errors": [
@@ -177,7 +153,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -185,7 +161,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-27T02%3A39%3A21Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-28T07%3A11%3A30Z"
   }
  ]
 }
