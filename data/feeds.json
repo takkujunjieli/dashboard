@@ -1,6 +1,46 @@
 {
- "updated_at": "2026-12-08T07:12:07+00:00",
+ "updated_at": "2026-12-09T05:55:32+00:00",
  "items": [
+  {
+   "source": "Seeking Alpha Transcripts",
+   "category": "news",
+   "title": "Space Exploration Technologies Corp. (SPCX) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+   "link": "https://seekingalpha.com/article/4976078-space-exploration-technologies-corp-spcx-presents-at-10th-annual-wells-fargo-tmt-summit?source=feed_sector_transcripts",
+   "published": "2026-12-09T03:35:08+00:00",
+   "summary": ""
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "published": "2026-12-09T03:15:59+00:00",
+   "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "published": "2026-12-09T02:19:47+00:00",
+   "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "published": "2026-12-08T16:05:05+00:00",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "published": "2026-12-08T14:32:57+00:00",
+   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -128,22 +168,6 @@
    "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
    "published": "2026-12-01T05:07:54+00:00",
    "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-   "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-   "published": "2026-11-30T11:06:32+00:00",
-   "summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "published": "2026-11-30T06:43:14+00:00",
-   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation."
   }
  ],
  "errors": [
@@ -153,7 +177,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -161,7 +185,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-28T07%3A11%3A30Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-29T05%3A54%3A54Z"
   }
  ]
 }
