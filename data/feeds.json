@@ -1,21 +1,45 @@
 {
- "updated_at": "2026-12-10T09:47:54+00:00",
+ "updated_at": "2026-12-11T11:00:06+00:00",
  "items": [
   {
    "source": "Seeking Alpha Transcripts",
    "category": "news",
-   "title": "Intel Corporation (INTC) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-   "link": "https://seekingalpha.com/article/4976485-intel-corporation-intc-presents-at-barclays-24th-annual-global-technology-conference?source=feed_sector_transcripts",
-   "published": "2026-12-10T04:15:29+00:00",
+   "title": "Palo Alto Networks, Inc. (PANW) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+   "link": "https://seekingalpha.com/article/4976897-palo-alto-networks-inc-panw-presents-at-barclays-24th-annual-global-technology-conference?source=feed_sector_transcripts",
+   "published": "2026-12-11T00:18:14+00:00",
    "summary": ""
   },
   {
-   "source": "Seeking Alpha Transcripts",
+   "source": "CNBC Markets",
    "category": "news",
-   "title": "Broadcom Inc. (AVGO) Q4 2026 Earnings Call Transcript",
-   "link": "https://seekingalpha.com/article/4976530-broadcom-inc-avgo-q4-2026-earnings-call-transcript?source=feed_sector_transcripts",
-   "published": "2026-12-10T04:05:14+00:00",
-   "summary": ""
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "published": "2026-12-10T22:57:36+00:00",
+   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "published": "2026-12-10T19:51:51+00:00",
+   "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "published": "2026-12-10T16:51:27+00:00",
+   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+   "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+   "published": "2026-12-10T12:52:50+00:00",
+   "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor."
   },
   {
    "source": "CNBC Markets",
@@ -144,38 +168,6 @@
    "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
    "published": "2026-12-03T21:28:10+00:00",
    "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Private companies added 76,000 jobs in November, close to expectations",
-   "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "published": "2026-12-02T15:25:52+00:00",
-   "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-   "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-   "published": "2026-12-02T09:18:21+00:00",
-   "summary": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "published": "2026-12-02T08:28:24+00:00",
-   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "published": "2026-12-01T19:57:38+00:00",
-   "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team."
   }
  ],
  "errors": [
@@ -185,7 +177,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -193,7 +185,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-11-30T09%3A47%3A16Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-01T10%3A59%3A48Z"
   }
  ]
 }
