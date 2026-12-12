@@ -1,13 +1,21 @@
 {
- "updated_at": "2026-12-11T11:00:06+00:00",
+ "updated_at": "2026-12-12T11:15:51+00:00",
  "items": [
   {
    "source": "Seeking Alpha Transcripts",
    "category": "news",
-   "title": "Palo Alto Networks, Inc. (PANW) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-   "link": "https://seekingalpha.com/article/4976897-palo-alto-networks-inc-panw-presents-at-barclays-24th-annual-global-technology-conference?source=feed_sector_transcripts",
-   "published": "2026-12-11T00:18:14+00:00",
+   "title": "ServiceNow, Inc. (NOW) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+   "link": "https://seekingalpha.com/article/4977304-servicenow-inc-now-presents-at-barclays-24th-annual-global-technology-conference-transcript?source=feed_sector_transcripts",
+   "published": "2026-12-12T05:29:12+00:00",
    "summary": ""
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "published": "2026-12-11T20:37:45+00:00",
+   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks."
   },
   {
    "source": "CNBC Markets",
@@ -148,14 +156,6 @@
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-   "published": "2026-12-04T09:46:44+00:00",
-   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
    "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
    "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
    "published": "2026-12-04T06:03:37+00:00",
@@ -177,7 +177,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -185,7 +185,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-01T10%3A59%3A48Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-02T11%3A15%3A14Z"
   }
  ]
 }
