@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-13T09:12:30+00:00",
+ "updated_at": "2026-12-14T09:36:00+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "published": "2026-12-13T22:47:31+00:00",
+   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn."
+  },
   {
    "source": "Seeking Alpha Transcripts",
    "category": "news",
@@ -156,18 +164,10 @@
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "published": "2026-12-04T06:03:37+00:00",
-   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "The big November jobs report will be released Friday. Here's what to expect",
-   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "published": "2026-12-03T21:28:10+00:00",
-   "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000."
+   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "published": "2026-12-04T09:46:44+00:00",
+   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands."
   }
  ],
  "errors": [
@@ -185,7 +185,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-03T09%3A11%3A53Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-04T09%3A35%3A23Z"
   }
  ]
 }
