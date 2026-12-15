@@ -1,21 +1,69 @@
 {
- "updated_at": "2026-12-14T09:36:00+00:00",
+ "updated_at": "2026-12-15T15:31:43+00:00",
  "items": [
+  {
+   "source": "Seeking Alpha Transcripts",
+   "category": "news",
+   "title": "ServiceNow, Inc. (NOW) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+   "link": "https://seekingalpha.com/article/4977989-servicenow-inc-now-presents-at-10th-annual-wells-fargo-tmt-summit-transcript?source=feed_sector_transcripts",
+   "published": "2026-12-15T15:04:27+00:00",
+   "summary": ""
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "The economy isn't doing Main Street many favors",
+   "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "published": "2026-12-15T14:45:59+00:00",
+   "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "published": "2026-12-15T14:20:51+00:00",
+   "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "published": "2026-12-15T03:30:00+00:00",
+   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy."
+  },
+  {
+   "source": "Seeking Alpha Transcripts",
+   "category": "news",
+   "title": "Fortinet, Inc. (FTNT) OT Security Deep Dive: Market Opportunity, Differentiation and Solutions Transcript",
+   "link": "https://seekingalpha.com/article/4977754-fortinet-inc-ftnt-ot-security-deep-dive-market-opportunity-differentiation-and-solutions?source=feed_sector_transcripts",
+   "published": "2026-12-15T01:14:16+00:00",
+   "summary": ""
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "published": "2026-12-14T14:21:00+00:00",
+   "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
    "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
    "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "published": "2026-12-13T22:47:31+00:00",
+   "published": "2026-12-14T13:08:20+00:00",
    "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn."
   },
   {
-   "source": "Seeking Alpha Transcripts",
+   "source": "CNBC Markets",
    "category": "news",
-   "title": "ServiceNow, Inc. (NOW) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-   "link": "https://seekingalpha.com/article/4977304-servicenow-inc-now-presents-at-barclays-24th-annual-global-technology-conference-transcript?source=feed_sector_transcripts",
-   "published": "2026-12-12T05:29:12+00:00",
-   "summary": ""
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "published": "2026-12-14T11:07:32+00:00",
+   "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes."
   },
   {
    "source": "CNBC Markets",
@@ -128,46 +176,6 @@
    "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
    "published": "2026-12-07T00:52:54+00:00",
    "summary": "Modern China's first generation of entrepreneurs face a business transition test."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "AI is changing the labor market — even if it’s not killing jobs",
-   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "published": "2026-12-06T15:06:45+00:00",
-   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-   "published": "2026-12-04T15:52:20+00:00",
-   "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-   "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-   "published": "2026-12-04T13:57:27+00:00",
-   "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "published": "2026-12-04T13:25:44+00:00",
-   "summary": "Trump said the pair discussed the economy and the labor market."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-   "published": "2026-12-04T09:46:44+00:00",
-   "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands."
   }
  ],
  "errors": [
@@ -185,7 +193,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-04T09%3A35%3A23Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-05T15%3A31%3A05Z"
   }
  ]
 }
