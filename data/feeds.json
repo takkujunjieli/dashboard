@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-15T15:31:43+00:00",
+ "updated_at": "2026-12-16T09:35:05+00:00",
  "items": [
   {
-   "source": "Seeking Alpha Transcripts",
+   "source": "CNBC Markets",
    "category": "news",
-   "title": "ServiceNow, Inc. (NOW) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
-   "link": "https://seekingalpha.com/article/4977989-servicenow-inc-now-presents-at-10th-annual-wells-fargo-tmt-summit-transcript?source=feed_sector_transcripts",
-   "published": "2026-12-15T15:04:27+00:00",
-   "summary": ""
+   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+   "published": "2026-12-16T01:30:39+00:00",
+   "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations."
   },
   {
    "source": "CNBC Markets",
    "category": "news",
    "title": "The economy isn't doing Main Street many favors",
    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "published": "2026-12-15T14:45:59+00:00",
+   "published": "2026-12-15T17:00:32+00:00",
    "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits."
   },
   {
@@ -22,7 +22,7 @@
    "category": "news",
    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "published": "2026-12-15T14:20:51+00:00",
+   "published": "2026-12-15T15:45:12+00:00",
    "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained."
   },
   {
@@ -32,14 +32,6 @@
    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "published": "2026-12-15T03:30:00+00:00",
    "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy."
-  },
-  {
-   "source": "Seeking Alpha Transcripts",
-   "category": "news",
-   "title": "Fortinet, Inc. (FTNT) OT Security Deep Dive: Market Opportunity, Differentiation and Solutions Transcript",
-   "link": "https://seekingalpha.com/article/4977754-fortinet-inc-ftnt-ot-security-deep-dive-market-opportunity-differentiation-and-solutions?source=feed_sector_transcripts",
-   "published": "2026-12-15T01:14:16+00:00",
-   "summary": ""
   },
   {
    "source": "CNBC Markets",
@@ -168,14 +160,6 @@
    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
    "published": "2026-12-08T14:32:57+00:00",
    "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-   "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-   "published": "2026-12-07T00:52:54+00:00",
-   "summary": "Modern China's first generation of entrepreneurs face a business transition test."
   }
  ],
  "errors": [
@@ -185,7 +169,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -193,7 +177,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-05T15%3A31%3A05Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-06T09%3A34%3A48Z"
   }
  ]
 }
