@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-16T09:35:05+00:00",
+ "updated_at": "2026-12-17T01:52:00+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "published": "2026-12-17T00:01:01+00:00",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -148,14 +156,6 @@
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "published": "2026-12-08T16:05:05+00:00",
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
    "published": "2026-12-08T14:32:57+00:00",
@@ -169,7 +169,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -177,7 +177,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-06T09%3A34%3A48Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-07T01%3A51%3A23Z"
   }
  ]
 }
