@@ -1,3 +1,4 @@
+import {createDailyPanes} from './daily-panes.mjs';
 import {dashboardStorage as localStorage} from './dashboard-data.mjs?v=20261028-manual-versions';
 import {accountDisplayName} from './account-display.mjs';
 import {mountTradeLinkGroupEditor} from './trade-link-ui.js?v=20261028-manual-versions';
@@ -58,6 +59,7 @@ function expLabel(exp, dte) {
 }
 let chart, candles, volume, turnover, ema9L, ema21L, vwapL, bbU, bbL, vsU, vsL, subChart, gexLine;
 let indSub, atrL, pdiL, mdiL, adxL;  // 指标副图(ATR / DMI-ADX,与价格不同量纲,单独一栏)
+let dailyPanes, ownershipData, dailyDates = [], macdValues;
 let macdSub, macdL, macdSignalL, macdHist;  // MACD 独立副图,避免与 ATR/ADX 量纲混用
 let overlayOn = JSON.parse(localStorage.getItem("wbOverlays") || "null")
   || { ema9: true, ema21: true, vwap: true, bb: false, vsig: false, macd: true, atr: false, adx: false };  // EMA 看趋势速度,MACD 看动量变化
@@ -370,7 +372,7 @@ const chartTheme = {
   grid: { vertLines: { color: "#1c2539" }, horzLines: { color: "#1c2539" } },
   crosshair: { mode: LWC.CrosshairMode.Normal },
   timeScale: { timeVisible: true, secondsVisible: false, borderColor: "#2a3550" },
-  rightPriceScale: { borderColor: "#2a3550" },
+  rightPriceScale: { borderColor: "#2a3550", minimumWidth: 84 },
   autoSize: true,
 };
 
@@ -433,6 +435,9 @@ function initCharts() {
 
   // 指标副图(DMI/ADX + ATR)改为懒创建(见 ensureIndSub):必须在容器 display:"" 可见时创建,
   // autoSize 才能量到真实尺寸;若在此处(容器 display:none 0×0)创建,autoSize 之后不恢复、画布 0 宽画不出线。
+  dailyPanes = createDailyPanes({root: $("daily-indicators"), storage: localStorage, LWC,
+    theme: chartTheme, hover: syncDailyHover, sync: syncSubs});
+  chart.subscribeCrosshairMove(event => syncDailyHover(chart, event));
   chart.timeScale().subscribeVisibleLogicalRangeChange(syncSubs);  // 主图平移/缩放 → 两副图按时间范围对齐
 
   // 直接调用(不裹 rAF):后台标签页 rAF 会被节流不触发。
@@ -824,7 +829,9 @@ function renderChart() {
   }
   renderLadder();  // 内含 VP 叠加;setVisibleLogicalRange 也会触发 subscribe 兜底
   renderIndSub();  // ATR / ADX 指标副图(与主图同源 bars)
+  dailyDates = daily ? bars.map(t) : [];
   renderMacdSub(); // MACD 动量副图
+  dailyPanes.render(daily ? bars : null, dailyDates, ownershipData?.tickers?.[SYM], ownershipData?.errors?.[SYM]);
 }
 
 /* ---------- 指标副图(ATR / DMI-ADX;与价格不同量纲,单独一栏)---------- */
@@ -880,28 +887,35 @@ function ensureMacdSub() {
   macdL = macdSub.addLineSeries({ color: "#60a5fa", lineWidth: 2, priceLineVisible: false, lastValueVisible: false });
   macdSignalL = macdSub.addLineSeries({ color: "#f59e0b", lineWidth: 1, priceLineVisible: false, lastValueVisible: false });
   macdL.createPriceLine({ price: 0, color: "#64748b88", lineWidth: 1, lineStyle: LWC.LineStyle.Dotted, axisLabelVisible: false });
-  macdSub.subscribeCrosshairMove(renderMacdHover);
+  macdSub.subscribeCrosshairMove(event => syncDailyHover(macdSub, event));
   const r = chart.timeScale().getVisibleLogicalRange();
   if (r) macdSub.timeScale().setVisibleLogicalRange(r);
 }
 
-function renderMacdHover(param) {
-  const title = $("macd-sub-title");
-  if (!title) return;
-  if (param.time == null || !param.point) {
-    title.textContent = title.dataset.summary || "";
-    return;
-  }
-  const time = param.time;
-  const date = typeof time === "string" ? time
-    : typeof time === "number" ? new Date(time * 1000).toISOString().slice(0, 10)
-    : `${time.year}-${String(time.month).padStart(2, "0")}-${String(time.day).padStart(2, "0")}`;
-  const value = (series) => {
-    const v = param.seriesData.get(series)?.value;
-    const raw = series === macdHist ? v / MACD_HIST_VISUAL_SCALE : v;
-    return Number.isFinite(raw) ? raw.toFixed(4) : "—";
-  };
-  title.textContent = `${date} · MACD ${value(macdL)} · Signal ${value(macdSignalL)} · 柱状图 ${value(macdHist)}`;
+// Daily charts have the same ordered time grid, including warm-up whitespace.
+let syncingHover = false;
+function syncDailyHover(source, event) {
+  if (TF !== "1d" || syncingHover || !dailyPanes) return;
+  syncingHover = true;
+  try {
+    const index = event.point && event.time != null ? dailyDates.indexOf(tradeChartTimeKey(event.time)) : -1;
+    const time = dailyDates[index];
+    dailyPanes.crosshair(source, time ? index : null);
+    if (source !== chart) {
+      if (time) chart.setCrosshairPosition(barsFor(SYM, TF)[index][4], time, candles);
+      else chart.clearCrosshairPosition();
+    }
+    if (!macdSub || overlayOn.macd === false || !macdValues) return;
+    const title = $("macd-sub-title"), {main, signal, hist} = macdValues;
+    if (source !== macdSub) {
+      if (time && main[index] != null) macdSub.setCrosshairPosition(main[index], time, macdL);
+      else macdSub.clearCrosshairPosition();
+    }
+    const value = series => series[index]?.toFixed(4) ?? "—";
+    title.textContent = time
+      ? `${time} · MACD ${value(main)} · Signal ${value(signal)} · 柱状图 ${value(hist)}`
+      : title.dataset.summary || "";
+  } finally { syncingHover = false; }
 }
 
 function renderMacdSub() {
@@ -915,26 +929,24 @@ function renderMacdSub() {
     return;
   }
   ensureMacdSub();
-  let bars = barsFor(SYM, TF);
-  const daily = TF === "1d";
-  if (!daily && !showETH) bars = bars.filter((b) => isRTH(b[0]));
-  const t = (b) => daily ? etDay(b[0]) : tconv(b[0]);
-  const line = (vals) => vals.map((v, i) => v == null ? null : ({ time: t(bars[i]), value: v })).filter(Boolean);
+  const bars = barsFor(SYM, TF);
+  const line = vals => vals.map((v, i) => v == null ? {time: dailyDates[i]} : {time: dailyDates[i], value: v});
   const values = macd(bars.map((b) => b[4]), 12, 26, 9);
+  macdValues = values;
   macdL.setData(line(values.main));
   macdSignalL.setData(line(values.signal));
-  macdHist.setData(values.hist.map((v, i) => v == null ? null : ({
-    time: t(bars[i]), value: v * MACD_HIST_VISUAL_SCALE, color: v >= 0 ? "#34d39999" : "#f8717199",
-  })).filter(Boolean));
+  macdHist.setData(values.hist.map((v, i) => v == null ? {time: dailyDates[i]} : ({
+    time: dailyDates[i], value: v * MACD_HIST_VISUAL_SCALE, color: v >= 0 ? "#34d39999" : "#f8717199",
+  })));
   const markers = [];
   for (let i = 1; i < values.main.length; i++) {
     const prevMain = values.main[i - 1], prevSignal = values.signal[i - 1];
     const currMain = values.main[i], currSignal = values.signal[i];
     if ([prevMain, prevSignal, currMain, currSignal].some((v) => v == null)) continue;
     if (prevMain <= prevSignal && currMain > currSignal) {
-      markers.push({ time: t(bars[i]), position: "belowBar", color: "#22c55e", shape: "arrowUp" });
+      markers.push({ time: dailyDates[i], position: "belowBar", color: "#22c55e", shape: "arrowUp" });
     } else if (prevMain >= prevSignal && currMain < currSignal) {
-      markers.push({ time: t(bars[i]), position: "aboveBar", color: "#ef4444", shape: "arrowDown" });
+      markers.push({ time: dailyDates[i], position: "aboveBar", color: "#ef4444", shape: "arrowDown" });
     }
   }
   macdL.setMarkers(markers);
@@ -947,14 +959,17 @@ function renderMacdSub() {
   requestAnimationFrame(syncSubs);
 }
 
-// 三类副图(MACD、ADX/DMI、净GEX)按主图"可见时间范围"对齐。副图数据网格与主图不同(GEX 稀疏、
-// 指标有 warmup 偏移),故用时间范围而非逻辑索引,平移/缩放主图时都能对齐。
+// Preserve fractional zoom and right-side whitespace. GEX and DMI use sparse grids.
 function syncSubs() {
   const tr = chart && chart.timeScale().getVisibleRange();
   if (!tr) return;
+  const range = chart.timeScale().getVisibleLogicalRange();
+  if (TF === "1d" && range && dailyDates.length) {
+    dailyPanes?.align(range);
+    if (macdSub && overlayOn.macd !== false) macdSub.timeScale().setVisibleLogicalRange(range);
+  }
   try { if (subChart) subChart.timeScale().setVisibleRange(tr); } catch { /* 数据未就绪 */ }
   try { if (indSub && $("ind-sub").style.display !== "none") indSub.timeScale().setVisibleRange(tr); } catch { /* 容器刚显示 */ }
-  try { if (macdSub && $("macd-sub").style.display !== "none") macdSub.timeScale().setVisibleRange(tr); } catch { /* 容器刚显示 */ }
 }
 
 /* ---------- 盘中净 GEX 副图(按所选到期桶) ---------- */
@@ -1933,7 +1948,8 @@ let lastBarsAt = 0;
 const BARS_MIN_MS = 120_000;
 async function loadData(force = false) {
   const wantBars = force || !BARS || (Date.now() - lastBarsAt >= BARS_MIN_MS);
-  const [research, gex, gexh, week, bars] = await Promise.all([
+  const [ownership, research, gex, gexh, week, bars] = await Promise.all([
+    loadJSON("data/institutional_ownership.json"),
     loadFreshJSON("data/research.json"),
     loadFreshJSON("data/gex.json"),
     loadFreshJSON("data/gex_history.json"),
@@ -1941,6 +1957,7 @@ async function loadData(force = false) {
     wantBars ? loadFreshJSON("data/bars_intraday.json") : Promise.resolve(null),
   ]);
   RESEARCH = research;
+  if (ownership) ownershipData = ownership;
   if (research?.data_mode === "equity_only") {
     GEX = { tickers: {}, errors: [] };
     GEXH = { points: [] };

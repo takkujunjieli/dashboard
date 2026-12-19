@@ -1139,12 +1139,12 @@ def _prefetch_ticker(sym: str, snapshots: dict, old_bars: dict, skip_extras: boo
     if not skip_extras and not bars_d:
         if use_massive:
             try:
-                bars_d = fetch_bars(sym, 1, "day", 183, 200); src_d = "massive"
+                bars_d = fetch_bars(sym, 1, "day", 450, 300); src_d = "massive"
             except Exception as exc:  # noqa: BLE001
                 errs.append(f"{sym} bars_d(massive): {redact(exc)}")
         if not bars_d:
             try:
-                bars_d = bars_yahoo(sym, "1d", "6mo", 200); src_d = "yahoo"
+                bars_d = bars_yahoo(sym, "1d", "2y", 300); src_d = "yahoo"
             except Exception as exc:  # noqa: BLE001
                 errs.append(f"{sym} bars_d(yahoo): {redact(exc)}")
         if use_massive:
@@ -1210,7 +1210,7 @@ def main(tickers: list | None = None, merge: bool = False) -> None:
         alpaca_specs = [(key_name, f"{mult}Min", days, keep)
                          for key_name, mult, timespan, days, _yiv, _ypd, keep in INTRADAY_SPECS
                          if timespan == "minute"]
-        alpaca_specs.append(("bars_d", "1Day", 183, 200))
+        alpaca_specs.append(("bars_d", "1Day", 450, 300))
         for key_name, timeframe, days, keep in alpaca_specs:
             try:
                 alpaca_sets[key_name] = fetch_alpaca_bars(targets, timeframe, days, keep, now)

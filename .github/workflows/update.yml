@@ -28,6 +28,10 @@ jobs:
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
 
+      - name: 记录个股机构持仓比例快照
+        run: python scripts/fetch_institutional.py
+        continue-on-error: true
+
       - name: 抓取精选机构 13F 持仓 (季度更新,低频)
         run: python scripts/fetch_13f.py
         env:

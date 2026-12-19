@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Short-Term Research Desk · Trading</title>
   <link rel="stylesheet" href="assets/style.css?v=20261014-daily-trade-reason">
+  <link rel="stylesheet" href="assets/daily-panes.css">
   <link rel="stylesheet" href="assets/theme.css?v=20261013-blue-volume">
 </head>
 
@@ -51,7 +52,7 @@
           <button data-tf="1m">1m</button>
           <button data-tf="5m" class="active">5m</button>
           <button data-tf="15m">15m</button>
-          <button data-tf="1d">1D</button>
+          <button data-tf="1d" title="日 K、MACD 与 7 项日线指标">1D</button>
         </div>
       </div>
       <div class="tb-group">
@@ -124,6 +125,11 @@
         </div>
         <div class="sub-title muted small" id="macd-sub-title" style="display:none"></div>
         <div id="macd-sub" style="display:none"></div>
+        <div id="daily-indicators" hidden>
+          <div class="daily-heading"><strong>日线指标</strong><time></time><span>点击指标展开或收起副图</span></div>
+          <div class="daily-menu" role="group" aria-label="日线副图"></div>
+          <div class="daily-stack"></div>
+        </div>
         <div class="sub-title muted small" id="ind-sub-title" style="display:none"></div>
         <div id="ind-sub" style="display:none"></div>
         <div class="sub-title muted small" id="gex-sub-title"></div>
@@ -167,7 +173,7 @@
   <footer class="muted small">Options/GEX: paused while Massive is unavailable.</footer>
 
   <script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"></script>
-  <script type="module" src="assets/trading-entry.js?v=20261029-clean-notes"></script>
+  <script type="module" src="assets/trading-entry.js?v=20261219-daily"></script>
 </body>
 
 </html>
