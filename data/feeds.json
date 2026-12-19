@@ -1,12 +1,20 @@
 {
- "updated_at": "2026-12-18T00:43:17+00:00",
+ "updated_at": "2026-12-19T00:38:11+00:00",
  "items": [
+  {
+   "source": "Seeking Alpha Transcripts",
+   "category": "news",
+   "title": "Carnival Corporation Ltd. (CCL) Q4 2026 Earnings Call Transcript",
+   "link": "https://seekingalpha.com/article/4979050-carnival-corporation-ltd-ccl-q4-2026-earnings-call-transcript?source=feed_sector_transcripts",
+   "published": "2026-12-18T22:31:11+00:00",
+   "summary": ""
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "published": "2026-12-18T00:00:10+00:00",
+   "published": "2026-12-18T03:58:03+00:00",
    "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
   },
   {
@@ -177,7 +185,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-08T00%3A42%3A41Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-09T00%3A37%3A34Z"
   }
  ]
 }
