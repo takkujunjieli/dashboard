@@ -3,10 +3,12 @@
 .daily-heading { color: var(--muted); margin-bottom: 7px; }
 .daily-heading strong { color: var(--text); font-size: 13px; }
 .daily-heading span { margin-left: auto; font-size: 11px; }
-.daily-menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 5px; }
+.daily-menu { container-type: inline-size; }
+.daily-trend, .daily-other { display: grid; gap: 5px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.daily-other { margin-top: 5px; grid-template-columns: repeat(9, minmax(0, 1fr)); }
 .daily-menu button { color: var(--muted); cursor: pointer; text-align: left; padding: 6px 9px;
   border: 1px solid var(--border); border-radius: 7px; background: var(--card); font: inherit; }
-.daily-menu button:last-child, .daily-menu button:nth-child(3) { grid-column: span 2; }
+.daily-other [data-indicator="ownership"], .daily-other [data-indicator="overnight"] { grid-column: span 2; }
 .daily-menu button:hover, .daily-menu button[aria-pressed=true] { background: var(--raised); border-color: var(--series); }
 .daily-menu button[aria-pressed=true] span, .daily-caption strong { color: var(--series); }
 .daily-menu button b { display: block; color: var(--text); font-size: 12px; font-weight: 550; }
@@ -17,6 +19,13 @@
 .daily-note, .daily-empty { font-size: 11px; color: var(--muted); }
 .daily-note { margin: 3px 0 0; }
 .daily-empty { height: auto; background: var(--card); padding: 10px; border-radius: 5px; }
-@media (max-width: 620px) {
-  .daily-menu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@container (max-width: 855px) {
+  .daily-other { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .daily-other [data-indicator="vr"] { grid-column: span 2; }
+  .daily-other [data-indicator="ownership"] { grid-column: span 4; }
+}
+@container (max-width: 585px) {
+  .daily-trend, .daily-other { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .daily-other [data-indicator="vr"], .daily-other [data-indicator="ownership"] { grid-column: span 2; }
+  .daily-menu button { padding-inline: 6px; }
 }

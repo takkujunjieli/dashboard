@@ -1,5 +1,16 @@
 import {dailyIndicators, ownershipHistory} from './daily-indicators.mjs';
 
+const trendSpecs = [
+  {key: 'atrPct', label: 'ATR%', title: 'ATR% · 14D', color: '#61d7c7', unit: '%',
+    note: 'ATR(14) ÷ 当日收盘价，以百分比显示。数值越大，近期相对波幅越大。'},
+  {key: 'ema21Distance', label: 'EMA21 Distance', title: 'EMA21 Distance · ATR(14)', color: '#b5a2ff',
+    signed: true, unit: ' ATR', base: 0, note: '（收盘价 − EMA21）÷ ATR(14)。正值在均线上方，负值在均线下方。'},
+  {key: 'adxSlope', label: 'ADX Slope', title: 'ADX Slope · 5D', color: '#f7ba62',
+    signed: true, unit: ' 点', base: 0, note: 'ADX(14) 减去 5 个交易日前的值。正值表示趋势增强，负值表示趋势减弱，涨跌方向需结合 DMI 判断。'},
+  {key: 'bbWidthPercentile', label: 'BB Width Percentile', title: 'BB Width Percentile · 63D', color: '#73bcff',
+    digits: 1, unit: '%', levels: [20, 80], note: '带宽 =（上轨 − 下轨）÷ 中轨，参数为 BB(20, 2)。与此前 63 个交易日比较，虚线标记第 20 和 80 分位，越低表示波动越收窄。'},
+];
+
 const specs = [
   {key: 'relative', label: '相对换手', title: 'Relative Turnover · 20D', color: '#62b6ff',
     base: 1, unit: '×', histogram: true, note: '散户活跃度代理 · 当日成交股数 ÷ 前 20 日均量，假设流通股本稳定。包含机构交易，无法识别散户占比。'},
@@ -17,18 +28,23 @@ const specs = [
     unit: '%', note: 'Yahoo Finance 机构持股占比。按美东采集日向后沿用，首条记录前留空。超过 100% 的源数据原样保留。'},
 ];
 const dayColor = '#61c5fa';
-const format = (spec, v) => Number.isFinite(v) ? v.toFixed(spec.digits ?? 2) + (spec.unit || '') : '—';
+function format(spec, v) {
+  if (!Number.isFinite(v)) return '—';
+  const text = v.toFixed(spec.digits ?? 2);
+  const sign = spec.signed && Number(text) > 0 ? '+' : '';
+  return sign + (Number(text) === 0 ? text.replace('-', '') : text) + (spec.unit || '');
+}
 
 export function createDailyPanes({root, storage, LWC, theme, hover, sync}) {
   let rows = [], latest = null, panes = [], failed = false;
-  let selected = ['relative'];
+  let selected = ['atrPct', 'relative'];
   try {
     const saved = JSON.parse(storage.getItem('wbDailyIndicators'));
     if (Array.isArray(saved)) selected = saved;
   } catch { /* Keep the default when the saved preference is malformed. */ }
   const menu = root.querySelector('.daily-menu'), stack = root.querySelector('.daily-stack');
   const date = root.querySelector('time');
-  const controls = specs.map(spec => {
+  const controls = [...trendSpecs, ...specs].map(spec => {
     const button = document.createElement('button');
     button.type = 'button';
     button.title = spec.note;
@@ -40,7 +56,7 @@ export function createDailyPanes({root, storage, LWC, theme, hover, sync}) {
       storage.setItem('wbDailyIndicators', JSON.stringify(selected));
       rebuild();
     };
-    menu.append(button);
+    menu.querySelector(trendSpecs.includes(spec) ? '.daily-trend' : '.daily-other').append(button);
     return {button, value: button.querySelector('b'), spec};
   });
 
@@ -90,6 +106,9 @@ export function createDailyPanes({root, storage, LWC, theme, hover, sync}) {
     const precision = spec.digits ?? 2;
     const options = {priceLineVisible: false, lastValueVisible: false, color: spec.color,
       priceFormat: {type: 'price', precision, minMove: 10 ** -precision}};
+    if (spec.key === 'bbWidthPercentile') {
+      options.autoscaleInfoProvider = () => ({priceRange: {minValue: 0, maxValue: 100}});
+    }
     const line = spec.histogram ? chart.addHistogramSeries(options) :
       chart.addLineSeries({...options, lineWidth: 2, lineType: spec.key === 'ownership' ? LWC.LineType.WithSteps : LWC.LineType.Simple});
     const points = key => rows.map(row => {
@@ -101,8 +120,10 @@ export function createDailyPanes({root, storage, LWC, theme, hover, sync}) {
     if (spec.key === 'overnight') {
       chart.addLineSeries({...options, color: dayColor, lineWidth: 2}).setData(points('intraday'));
     }
-    if (spec.base != null) line.createPriceLine({price: spec.base, lineWidth: 1, color: '#8999ad99',
-      lineStyle: LWC.LineStyle.Dashed, axisLabelVisible: false});
+    for (const price of spec.levels ?? (spec.base == null ? [] : [spec.base])) {
+      line.createPriceLine({price, lineWidth: 1, color: '#8999ad99',
+        lineStyle: LWC.LineStyle.Dashed, axisLabelVisible: false});
+    }
     chart.subscribeCrosshairMove(event => hover(chart, event));
     return {...pane, chart, line};
   }

@@ -1,3 +1,4 @@
+import {ema, bollinger, atr, dmiAdx} from './technical-indicators.mjs';
 import {createDailyPanes} from './daily-panes.mjs';
 import {dashboardStorage as localStorage} from './dashboard-data.mjs?v=20261028-manual-versions';
 import {accountDisplayName} from './account-display.mjs';
@@ -59,10 +60,9 @@ function expLabel(exp, dte) {
 }
 let chart, candles, volume, turnover, ema9L, ema21L, vwapL, bbU, bbL, vsU, vsL, subChart, gexLine;
 let indSub, atrL, pdiL, mdiL, adxL;  // 指标副图(ATR / DMI-ADX,与价格不同量纲,单独一栏)
-let dailyPanes, ownershipData, dailyDates = [], macdValues;
-let macdSub, macdL, macdSignalL, macdHist;  // MACD 独立副图,避免与 ATR/ADX 量纲混用
+let dailyPanes, ownershipData, dailyDates = [];
 let overlayOn = JSON.parse(localStorage.getItem("wbOverlays") || "null")
-  || { ema9: true, ema21: true, vwap: true, bb: false, vsig: false, macd: true, atr: false, adx: false };  // EMA 看趋势速度,MACD 看动量变化
+  || { ema9: true, ema21: true, vwap: true, bb: false, vsig: false, atr: false, adx: false };
 // AVWAP:手动多锚(点击图上任意 bar 从那时刻起算),按时间戳存、跨周期一致、可留多条确认点位
 let avwapLines = [];   // 每锚一条线 [{series, ts, color}]
 let avwapCtx = null;   // 当前 {bars, t},供点击锚定映射
@@ -140,35 +140,6 @@ function barsFor(sym, tf) {
   return researchOf(sym).bars_d || [];
 }
 
-function ema(closes, n) {
-  const k = 2 / (n + 1);
-  const out = [];
-  let prev = null;
-  closes.forEach((c, i) => {
-    prev = prev == null ? c : c * k + prev * (1 - k);
-    out.push(i < n - 1 ? null : prev);
-  });
-  return out;
-}
-
-/* MACD(12,26,9):快慢 EMA 差=趋势动量,柱状图=该动量相对信号线的变化。 */
-function macd(closes, fast = 12, slow = 26, signalN = 9) {
-  const f = ema(closes, fast), s = ema(closes, slow);
-  const main = f.map((v, i) => v == null || s[i] == null ? null : v - s[i]);
-  const signal = new Array(main.length).fill(null), hist = new Array(main.length).fill(null);
-  const k = 2 / (signalN + 1);
-  let prev = null, count = 0;
-  for (let i = 0; i < main.length; i++) {
-    if (main[i] == null) continue;
-    prev = prev == null ? main[i] : main[i] * k + prev * (1 - k);
-    if (++count >= signalN) {
-      signal[i] = prev;
-      hist[i] = main[i] - prev;
-    }
-  }
-  return { main, signal, hist };
-}
-
 function vwapPerDay(bars) {
   const out = [];
   let day = null, pv = 0, vol = 0;
@@ -207,67 +178,6 @@ function vwapLatest(sym, rth) {
   const { vals } = vwap1mSeries(sym, rth);
   for (let i = vals.length - 1; i >= 0; i--) if (vals[i] != null) return vals[i];
   return null;
-}
-
-/* 布林带:中轨 SMA(n),上下轨 ±k×标准差。返回 {up, lo} 与 closes 对齐(前 n-1 为 null) */
-function bollinger(closes, n = 20, k = 2) {
-  const up = [], lo = [];
-  for (let i = 0; i < closes.length; i++) {
-    if (i < n - 1) { up.push(null); lo.push(null); continue; }
-    let s = 0;
-    for (let j = i - n + 1; j <= i; j++) s += closes[j];
-    const m = s / n;
-    let v = 0;
-    for (let j = i - n + 1; j <= i; j++) v += (closes[j] - m) ** 2;
-    const sd = Math.sqrt(v / n);
-    up.push(m + k * sd); lo.push(m - k * sd);
-  }
-  return { up, lo };
-}
-
-/* Wilder 平滑(RMA):首个非空值起累积 n 个做 SMA 播种,之后 (prev*(n-1)+v)/n。保留前导 null */
-function rma(vals, n) {
-  const out = new Array(vals.length).fill(null);
-  let prev = null, sum = 0, cnt = 0;
-  for (let i = 0; i < vals.length; i++) {
-    const v = vals[i];
-    if (v == null) continue;
-    if (prev == null) { sum += v; if (++cnt === n) { prev = sum / n; out[i] = prev; } }
-    else { prev = (prev * (n - 1) + v) / n; out[i] = prev; }
-  }
-  return out;
-}
-
-/* True Range 序列(与 bars 对齐,首根为 null)。bars: [t,o,h,l,c,v] */
-function trueRanges(bars) {
-  const tr = [null];
-  for (let i = 1; i < bars.length; i++) {
-    const h = bars[i][2], l = bars[i][3], pc = bars[i - 1][4];
-    tr.push(Math.max(h - l, Math.abs(h - pc), Math.abs(l - pc)));
-  }
-  return tr;
-}
-
-/* ATR(n):真实波幅的 Wilder 平滑,价格单位、无方向。做止损距离/仓位/实现波动 */
-function atr(bars, n = 14) { return rma(trueRanges(bars), n); }
-
-/* DMI/ADX(n):+DI/−DI=方向动量,ADX=趋势强度(0–100,非方向)。ADX>25 趋势/<20 震荡 */
-function dmiAdx(bars, n = 14) {
-  const len = bars.length, pdm = [null], mdm = [null], tr = trueRanges(bars);
-  for (let i = 1; i < len; i++) {
-    const up = bars[i][2] - bars[i - 1][2];   // high − prevHigh
-    const dn = bars[i - 1][3] - bars[i][3];   // prevLow − low
-    pdm.push(up > dn && up > 0 ? up : 0);
-    mdm.push(dn > up && dn > 0 ? dn : 0);
-  }
-  const sP = rma(pdm, n), sM = rma(mdm, n), sT = rma(tr, n);
-  const pdi = [], mdi = [], dx = [];
-  for (let i = 0; i < len; i++) {
-    if (sT[i] == null || !sT[i]) { pdi.push(null); mdi.push(null); dx.push(null); continue; }
-    const p = 100 * sP[i] / sT[i], m = 100 * sM[i] / sT[i], s = p + m;
-    pdi.push(p); mdi.push(m); dx.push(s ? 100 * Math.abs(p - m) / s : 0);
-  }
-  return { pdi, mdi, adx: rma(dx, n) };
 }
 
 /* VWAP ±kσ 带:σ 为按会话累计的成交量加权标准差(每日重置),返回 {up, lo} */
@@ -663,7 +573,6 @@ const OVERLAYS = [
   { key: "vwap", label: "VWAP", get: () => [vwapL] },
   { key: "bb", label: "BB(20,2)", get: () => [bbU, bbL] },
   { key: "vsig", label: "VWAP±σ", get: () => [vsU, vsL] },
-  { key: "macd", label: "MACD", ind: true, get: () => [macdL, macdSignalL, macdHist] },
   { key: "adx", label: "ADX/DMI", ind: true, get: () => [pdiL, mdiL, adxL] },
   { key: "atr", label: "ATR", ind: true, get: () => [atrL] },
 ];
@@ -674,7 +583,6 @@ function applyOverlayVis() {
     o.get().forEach((s) => s && s.applyOptions({ visible: on }));
   }
   renderIndSub();  // 指标副图:按开关显隐整栏 + 填数据
-  renderMacdSub(); // MACD 使用独立零轴副图,不与 ATR/ADX 共用比例尺
 }
 
 function renderOverlayChips() {
@@ -830,7 +738,6 @@ function renderChart() {
   renderLadder();  // 内含 VP 叠加;setVisibleLogicalRange 也会触发 subscribe 兜底
   renderIndSub();  // ATR / ADX 指标副图(与主图同源 bars)
   dailyDates = daily ? bars.map(t) : [];
-  renderMacdSub(); // MACD 动量副图
   dailyPanes.render(daily ? bars : null, dailyDates, ownershipData?.tickers?.[SYM], ownershipData?.errors?.[SYM]);
 }
 
@@ -868,30 +775,6 @@ function renderIndSub() {
   requestAnimationFrame(syncSubs);  // 显示/换数据后按主图时间范围对齐
 }
 
-/* ---------- MACD 副图(独立零轴;MACD线=动量,柱=动量变化) ---------- */
-const MACD_HIST_VISUAL_SCALE = 2; // 仅放大柱形绘图,计算与读数保留原值
-function ensureMacdSub() {
-  if (macdSub) return;
-  macdSub = LWC.createChart($("macd-sub"), {
-    ...chartTheme,
-    handleScale: false, // 禁用滚轮、捏合和坐标轴缩放,只跟随主图
-    handleScroll: false,
-    rightPriceScale: {
-      ...chartTheme.rightPriceScale,
-      autoScale: true,
-      scaleMargins: { top: 0.05, bottom: 0.05 }, // 按可见数据适配,减少留白以用满副图高度
-    },
-    timeScale: { ...chartTheme.timeScale, timeVisible: true },
-  });
-  macdHist = macdSub.addHistogramSeries({ priceLineVisible: false, lastValueVisible: false, base: 0 });
-  macdL = macdSub.addLineSeries({ color: "#60a5fa", lineWidth: 2, priceLineVisible: false, lastValueVisible: false });
-  macdSignalL = macdSub.addLineSeries({ color: "#f59e0b", lineWidth: 1, priceLineVisible: false, lastValueVisible: false });
-  macdL.createPriceLine({ price: 0, color: "#64748b88", lineWidth: 1, lineStyle: LWC.LineStyle.Dotted, axisLabelVisible: false });
-  macdSub.subscribeCrosshairMove(event => syncDailyHover(macdSub, event));
-  const r = chart.timeScale().getVisibleLogicalRange();
-  if (r) macdSub.timeScale().setVisibleLogicalRange(r);
-}
-
 // Daily charts have the same ordered time grid, including warm-up whitespace.
 let syncingHover = false;
 function syncDailyHover(source, event) {
@@ -905,58 +788,7 @@ function syncDailyHover(source, event) {
       if (time) chart.setCrosshairPosition(barsFor(SYM, TF)[index][4], time, candles);
       else chart.clearCrosshairPosition();
     }
-    if (!macdSub || overlayOn.macd === false || !macdValues) return;
-    const title = $("macd-sub-title"), {main, signal, hist} = macdValues;
-    if (source !== macdSub) {
-      if (time && main[index] != null) macdSub.setCrosshairPosition(main[index], time, macdL);
-      else macdSub.clearCrosshairPosition();
-    }
-    const value = series => series[index]?.toFixed(4) ?? "—";
-    title.textContent = time
-      ? `${time} · MACD ${value(main)} · Signal ${value(signal)} · 柱状图 ${value(hist)}`
-      : title.dataset.summary || "";
   } finally { syncingHover = false; }
-}
-
-function renderMacdSub() {
-  const el = $("macd-sub"), tt = $("macd-sub-title");
-  if (!el) return;
-  const paneOn = TF === "1d" && overlayOn.macd !== false;
-  el.style.display = paneOn ? "" : "none";
-  if (tt) tt.style.display = paneOn ? "" : "none";
-  if (!paneOn) {
-    if (macdSub) { macdL.setMarkers([]); macdL.setData([]); macdSignalL.setData([]); macdHist.setData([]); }
-    return;
-  }
-  ensureMacdSub();
-  const bars = barsFor(SYM, TF);
-  const line = vals => vals.map((v, i) => v == null ? {time: dailyDates[i]} : {time: dailyDates[i], value: v});
-  const values = macd(bars.map((b) => b[4]), 12, 26, 9);
-  macdValues = values;
-  macdL.setData(line(values.main));
-  macdSignalL.setData(line(values.signal));
-  macdHist.setData(values.hist.map((v, i) => v == null ? {time: dailyDates[i]} : ({
-    time: dailyDates[i], value: v * MACD_HIST_VISUAL_SCALE, color: v >= 0 ? "#34d39999" : "#f8717199",
-  })));
-  const markers = [];
-  for (let i = 1; i < values.main.length; i++) {
-    const prevMain = values.main[i - 1], prevSignal = values.signal[i - 1];
-    const currMain = values.main[i], currSignal = values.signal[i];
-    if ([prevMain, prevSignal, currMain, currSignal].some((v) => v == null)) continue;
-    if (prevMain <= prevSignal && currMain > currSignal) {
-      markers.push({ time: dailyDates[i], position: "belowBar", color: "#22c55e", shape: "arrowUp" });
-    } else if (prevMain >= prevSignal && currMain < currSignal) {
-      markers.push({ time: dailyDates[i], position: "aboveBar", color: "#ef4444", shape: "arrowDown" });
-    }
-  }
-  macdL.setMarkers(markers);
-  let last = values.hist.length - 1;
-  while (last >= 0 && values.hist[last] == null) last--;
-  if (tt) tt.textContent = last >= 0
-    ? `MACD(12,26,9) · 动量 ${values.main[last].toFixed(2)} · Signal ${values.signal[last].toFixed(2)} · 变化 ${values.hist[last].toFixed(2)} · ↑ 金叉买入 / ↓ 死叉卖出`
-    : "MACD(12,26,9) · MACD线=趋势动量 · 柱=动量变化 · ↑ 金叉买入 / ↓ 死叉卖出";
-  if (tt) tt.dataset.summary = tt.textContent;
-  requestAnimationFrame(syncSubs);
 }
 
 // Preserve fractional zoom and right-side whitespace. GEX and DMI use sparse grids.
@@ -966,7 +798,6 @@ function syncSubs() {
   const range = chart.timeScale().getVisibleLogicalRange();
   if (TF === "1d" && range && dailyDates.length) {
     dailyPanes?.align(range);
-    if (macdSub && overlayOn.macd !== false) macdSub.timeScale().setVisibleLogicalRange(range);
   }
   try { if (subChart) subChart.timeScale().setVisibleRange(tr); } catch { /* 数据未就绪 */ }
   try { if (indSub && $("ind-sub").style.display !== "none") indSub.timeScale().setVisibleRange(tr); } catch { /* 容器刚显示 */ }

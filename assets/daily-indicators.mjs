@@ -1,3 +1,5 @@
+import {bollinger, dmiAdx, ema} from './technical-indicators.mjs';
+
 // One output per candle, including warm-up bars. All windows end at the candle.
 const positive = v => Number.isFinite(v) && v > 0;
 const mean = a => a.reduce((s, x) => s + x, 0) / a.length;
@@ -39,8 +41,25 @@ export function ownershipHistory(history) {
     .sort(([a], [b]) => a.localeCompare(b));
 }
 
+// Compare the current width with an independent trailing window. Ties get half weight.
+function widthPercentile(width, i, period = 63) {
+  const current = width[i];
+  if (i < period || !Number.isFinite(current)) return null;
+  let rank = 0;
+  for (let j = i - period; j < i; j++) {
+    if (!Number.isFinite(width[j])) return null;
+    if (width[j] < current) rank++;
+    else if (width[j] === current) rank += 0.5;
+  }
+  return 100 * rank / period;
+}
+
 export function dailyIndicators(bars, dates, history) {
   const observations = ownershipHistory(history);
+  const closes = bars.map(bar => bar[4]);
+  const ema21 = ema(closes, 21);
+  const {atr, adx} = dmiAdx(bars, 14);
+  const {width} = bollinger(closes, 20, 2);
   const volumes = [], illiquidity = [], returns = [], overnight = [], intraday = [];
   let next = 0, ownership = null, observed = null;
   return bars.map((bar, i) => {
@@ -62,6 +81,11 @@ export function dailyIndicators(bars, dates, history) {
     const r = windowOf(returns, 63), on = windowOf(overnight, 63), day = windowOf(intraday, 63);
     const ill = windowOf(illiquidity, 20);
     return {
+      atrPct: positive(close) && Number.isFinite(atr[i]) ? 100 * atr[i] / close : null,
+      ema21Distance: positive(atr[i]) && positive(close) && Number.isFinite(ema21[i])
+        ? (close - ema21[i]) / atr[i] : null,
+      adxSlope: Number.isFinite(adx[i]) && Number.isFinite(adx[i - 5]) ? adx[i] - adx[i - 5] : null,
+      bbWidthPercentile: widthPercentile(width, i),
       time, observed, ownership: ownership == null ? null : ownership * 100, relative,
       ac: r && autocorrelation(r), overnight: on && mean(on), intraday: day && mean(day),
       amihud: ill && mean(ill), kurtosis: r && excessKurtosis(r), vr: r && varianceRatio(r, 5),
