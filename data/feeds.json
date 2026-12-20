@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:38:11+00:00",
+ "updated_at": "2026-12-19T23:58:39+00:00",
  "items": [
   {
    "source": "Seeking Alpha Transcripts",
@@ -144,30 +144,6 @@
    "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
    "published": "2026-12-10T12:52:50+00:00",
    "summary": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "published": "2026-12-09T22:59:12+00:00",
-   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-   "published": "2026-12-09T21:38:45+00:00",
-   "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Here is what changed in the new Fed statement",
-   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-   "published": "2026-12-09T19:17:00+00:00",
-   "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October."
   }
  ],
  "errors": [
@@ -177,7 +153,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -185,7 +161,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-09T00%3A37%3A34Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-09T23%3A58%3A02Z"
   }
  ]
 }
