@@ -59,7 +59,8 @@
     "BE",
     "AAOI",
     "MU",
-    "CRWV"
+    "CRWV",
+    "LITE"
   ],
   "neutral": [
     "ALAB",
@@ -74,7 +75,6 @@
     "NET",
     "PANW",
     "U",
-    "LITE",
     "COIN",
     "INTC",
     "MSTR",
