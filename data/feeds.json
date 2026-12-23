@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-22T02:47:02+00:00",
+ "updated_at": "2026-12-23T01:30:34+00:00",
  "items": [
   {
-   "source": "Seeking Alpha Transcripts",
+   "source": "CNBC Markets",
    "category": "news",
-   "title": "Carnival Corporation Ltd. (CCL) Q4 2026 Earnings Call Transcript",
-   "link": "https://seekingalpha.com/article/4979050-carnival-corporation-ltd-ccl-q4-2026-earnings-call-transcript?source=feed_sector_transcripts",
-   "published": "2026-12-18T22:31:11+00:00",
-   "summary": ""
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "published": "2026-12-22T02:48:32+00:00",
+   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
   },
   {
    "source": "CNBC Markets",
@@ -113,7 +113,7 @@
   },
   {
    "source": "r/wallstreetbets 热帖",
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
   },
   {
    "source": "Reddit",
@@ -121,7 +121,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-12T02%3A46%3A25Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-13T01%3A29%3A57Z"
   }
  ]
 }
