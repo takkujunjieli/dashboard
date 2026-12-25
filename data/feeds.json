@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-24T01:34:46+00:00",
+ "updated_at": "2026-12-25T01:26:45+00:00",
  "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "published": "2026-12-24T06:41:17+00:00",
+   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture."
+  },
   {
    "source": "CNBC Markets",
    "category": "news",
@@ -96,30 +104,6 @@
    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "published": "2026-12-15T03:30:00+00:00",
    "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "published": "2026-12-14T14:21:00+00:00",
-   "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "published": "2026-12-14T13:08:20+00:00",
-   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "published": "2026-12-14T11:07:32+00:00",
-   "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes."
   }
  ],
  "errors": [
@@ -137,7 +121,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-14T01%3A34%3A09Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-15T01%3A26%3A08Z"
   }
  ]
 }
