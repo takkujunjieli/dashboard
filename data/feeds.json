@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T01:26:45+00:00",
+ "updated_at": "2026-12-26T01:18:31+00:00",
  "items": [
   {
    "source": "CNBC Markets",
@@ -80,30 +80,6 @@
    "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
    "published": "2026-12-16T01:30:39+00:00",
    "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "The economy isn't doing Main Street many favors",
-   "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "published": "2026-12-15T17:00:32+00:00",
-   "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "published": "2026-12-15T15:45:12+00:00",
-   "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "published": "2026-12-15T03:30:00+00:00",
-   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy."
   }
  ],
  "errors": [
@@ -121,7 +97,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-15T01%3A26%3A08Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-16T01%3A17%3A55Z"
   }
  ]
 }
