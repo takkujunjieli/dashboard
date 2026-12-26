@@ -1,0 +1,103 @@
+{
+ "updated_at": "2026-12-26T01:18:31+00:00",
+ "items": [
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "published": "2026-12-24T06:41:17+00:00",
+   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "published": "2026-12-23T15:16:06+00:00",
+   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "published": "2026-12-23T05:07:39+00:00",
+   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "published": "2026-12-22T02:48:32+00:00",
+   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "published": "2026-12-18T03:58:03+00:00",
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "published": "2026-12-17T15:09:51+00:00",
+   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "published": "2026-12-17T08:56:23+00:00",
+   "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "published": "2026-12-17T03:52:12+00:00",
+   "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "published": "2026-12-17T00:01:01+00:00",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+   "published": "2026-12-16T01:30:39+00:00",
+   "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations."
+  }
+ ],
+ "errors": [
+  {
+   "source": "r/stocks 热帖",
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/stocks/hot/.rss?limit=25"
+  },
+  {
+   "source": "r/wallstreetbets 热帖",
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/wallstreetbets/hot/.rss?limit=25"
+  },
+  {
+   "source": "Reddit",
+   "error": "匿名 JSON 被拒,已回退 RSS — 社区帖按 hot 榜排名排序但无点赞/评论数;配置 OAuth 可显示数值,见 README"
+  },
+  {
+   "source": "Massive News",
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-16T01%3A17%3A55Z"
+  }
+ ]
+}
