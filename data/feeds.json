@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T01:18:31+00:00",
+ "updated_at": "2026-12-27T00:56:43+00:00",
  "items": [
   {
    "source": "CNBC Markets",
@@ -64,22 +64,6 @@
    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
    "published": "2026-12-17T03:52:12+00:00",
    "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "published": "2026-12-17T00:01:01+00:00",
-   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "published": "2026-12-16T01:30:39+00:00",
-   "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations."
   }
  ],
  "errors": [
@@ -97,7 +81,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-16T01%3A17%3A55Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-17T00%3A56%3A06Z"
   }
  ]
 }
