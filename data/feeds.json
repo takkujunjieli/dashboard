@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T00:56:43+00:00",
+ "updated_at": "2026-12-28T01:17:58+00:00",
  "items": [
   {
    "source": "CNBC Markets",
@@ -40,30 +40,6 @@
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "published": "2026-12-18T03:58:03+00:00",
    "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "published": "2026-12-17T15:09:51+00:00",
-   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-   "published": "2026-12-17T08:56:23+00:00",
-   "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "published": "2026-12-17T03:52:12+00:00",
-   "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October."
   }
  ],
  "errors": [
@@ -81,7 +57,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-17T00%3A56%3A06Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-18T01%3A17%3A21Z"
   }
  ]
 }
