@@ -49,10 +49,7 @@
     "LFST",
     "HNGE"
   ],
-  "deep": [
-    "LFST",
-    "HNGE"
-  ],
+  "deep": [],
   "uncertain": [
     "GEV",
     "SNDK",
@@ -64,7 +61,9 @@
     "AAOI",
     "MU",
     "CRWV",
-    "LITE"
+    "LITE",
+    "HNGE",
+    "LFST"
   ],
   "neutral": [
     "ALAB",
