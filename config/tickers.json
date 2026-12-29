@@ -45,9 +45,12 @@
     "ZS",
     "CCL",
     "RCL",
-    "CHTR"
+    "CHTR",
+    "LFST"
   ],
-  "deep": [],
+  "deep": [
+    "LFST"
+  ],
   "uncertain": [
     "GEV",
     "SNDK",
