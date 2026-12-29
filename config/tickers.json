@@ -46,10 +46,12 @@
     "CCL",
     "RCL",
     "CHTR",
-    "LFST"
+    "LFST",
+    "HNGE"
   ],
   "deep": [
-    "LFST"
+    "LFST",
+    "HNGE"
   ],
   "uncertain": [
     "GEV",
