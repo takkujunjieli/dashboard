@@ -1,13 +1,21 @@
 {
- "updated_at": "2026-12-28T01:17:58+00:00",
+ "updated_at": "2026-12-29T03:48:27+00:00",
  "items": [
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "published": "2026-12-24T06:41:17+00:00",
+   "published": "2026-12-28T03:51:54+00:00",
    "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture."
+  },
+  {
+   "source": "CNBC Markets",
+   "category": "news",
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "published": "2026-12-28T02:01:54+00:00",
+   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
   },
   {
    "source": "CNBC Markets",
@@ -20,26 +28,10 @@
   {
    "source": "CNBC Markets",
    "category": "news",
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "published": "2026-12-23T05:07:39+00:00",
-   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
    "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
    "published": "2026-12-22T02:48:32+00:00",
    "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
-  },
-  {
-   "source": "CNBC Markets",
-   "category": "news",
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "published": "2026-12-18T03:58:03+00:00",
-   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
   }
  ],
  "errors": [
@@ -57,7 +49,7 @@
   },
   {
    "source": "Massive News",
-   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-18T01%3A17%3A21Z"
+   "error": "401 Client Error: Unauthorized for url: https://api.massiveprivateserver.site/v2/reference/news?apiKey=ma_7ungVgJVpdgcb99JWduZVNd6avF0cIZI&limit=100&sort=published_utc&order=desc&published_utc.gte=2026-12-19T03%3A47%3A51Z"
   }
  ]
 }
